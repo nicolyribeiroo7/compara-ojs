@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Operador ===</title>
+</head>
+<body>
+
+    <h2>Operador de Comparação Estrita (===)</h2>
+
+    <label>Valor 1:</label>
+    <input type="text" id="valor1"><br><br>
+
+    <label>Valor 2:</label>
+    <input type="text" id="valor2"><br><br>
+
+    <button onclick="comparar()">Comparar</button>
+
+    <div id="resultado"></div>
+
+    <script>
+        function comparar() {
+            let v1 = document.getElementById("valor1").value;
+            // let v2 = Number(document.getElementById("valor2").value);
+            let v2 = document.getElementById("valor2").value;
+
+            let resultado = (v1 === v2);
+
+            document.getElementById("resultado").innerHTML =
+                "Valor 1: " + v1 + " (tipo: " + typeof v1 + ")<br>" +
+                "Valor 2: " + v2 + " (tipo: " + typeof v2 + ")<br>" +
+                "Operação: " + v1 + " === " + v2 + "<br>" +
+                "Resultado: " + resultado + "<br><br>" +
+                "Obs: o operador === compara valor E tipo.";
+        }
+    </script>
+
+</body>
+</html>
